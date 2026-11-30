@@ -65,15 +65,15 @@ The included SQL scripts demonstrate core relational database concepts:
 
 1. **Create the Schema**: Run the DDL script to drop existing tables and build the database structure.
    ```bash
-   psql -U your_username -d your_database -f schema.sql
+   psql mydb -f schema.sql
    ```
 2. **Populate the Data**: Run the seed script to insert initial authors, books, members, categories, and loan records.
    ```bash
-   psql -U your_username -d your_database -f seed.sql
+   psql mydb -f seed.sql
    ```
 3. **Run Analytical Queries**: Execute the query script to test reports and transactions.
    ```bash
-   psql -U your_username -d your_database -f queries.sql
+   psql mydb -f queries.sql
    ```
 
 ## Future Improvements
